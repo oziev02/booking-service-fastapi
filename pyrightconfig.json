@@ -1,0 +1,15 @@
+{
+    "venvPath": "/home/oziev/Desktop/booking-service-fastapi",
+    "venv": "venv",
+    "executionEnvironments": [
+        {
+            "root": "/home/oziev/Desktop/booking-service-fastapi",
+            "pythonVersion": "3.12",
+            "pythonPlatform": "Linux",
+            "extraPaths": [
+                "/home/oziev/Desktop/booking-service-fastapi/venv/lib/python3.12/site-packages"
+            ]
+        }
+    ]
+}
+
